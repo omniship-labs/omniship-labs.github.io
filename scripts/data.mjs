@@ -43,8 +43,9 @@ export async function loadData(root) {
   const raised = Math.floor(oc.collective.stats.totalAmountReceived.valueInCents / 100);
   const backers = oc.collective.totalFinancialContributors;
 
+  const live = projects.filter((p) => p.live).length;
   const stats = [
-    { value: String(projects.filter((p) => p.live).length), label: 'live project' },
+    { value: String(live), label: live === 1 ? 'live project' : 'live projects' },
     {
       value: `${Math.round(
         (100 * projects.filter((p) => p.license === 'AGPL-3.0').length) / projects.length
