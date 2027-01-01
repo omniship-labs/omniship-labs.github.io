@@ -8,6 +8,7 @@
     { "label": "Test hardware & tooling", "pct": 25 }
   ],
   "projects": [
-    { "manifest": "https://get.eyeread.in/omniship-project.json", "live": true }
+    { "manifest": "https://get.eyeread.in/omniship-project.json", "live": true },
+    { "manifest": "https://frames.omniship.dev/omniship-project.json", "live": true }
   ]
 }
